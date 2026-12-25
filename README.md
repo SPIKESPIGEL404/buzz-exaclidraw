@@ -4,7 +4,7 @@ A shared whiteboard in each Buzz channel. You and your agents draw on the same b
 
 ## Install
 
-In Buzz, open **All plugins**, choose **Add**, and enter this Git address:
+In Buzz, open the **Plugins** page and choose **Add**. Under **Git or GitHub repository**, enter this address and choose **Find**, then **Install plugin**:
 
 ```
 https://github.com/SPIKESPIGEL404/buzz-exaclidraw
