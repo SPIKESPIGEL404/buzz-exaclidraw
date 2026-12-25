@@ -53,3 +53,7 @@ npm run build
 ```
 
 `dist/` is the plugin folder, kept in the repository so that Buzz can install it. The licenses of the software inside `plugin.js` are in [THIRD_PARTY_NOTICES.txt](https://github.com/SPIKESPIGEL404/buzz-exaclidraw/blob/main/THIRD_PARTY_NOTICES.txt).
+
+## License
+
+[MIT](https://github.com/SPIKESPIGEL404/buzz-exaclidraw/blob/main/LICENSE). The software inside `plugin.js` keeps its own licenses.
