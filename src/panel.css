@@ -1,0 +1,22 @@
+.wbp-host{height:100%;min-height:0}
+.wbp{display:flex;flex-direction:column;height:100%;min-height:320px;font:13px/1.4 system-ui,sans-serif;color:#1b1b1f;background:#fff;--wbp-line:#e3e3e8;--wbp-fill:#f3f3f6}
+.wbp[data-dark]{color:#ececf1;background:#121212;--wbp-line:#34343a;--wbp-fill:#232329}
+.wbp-canvas{position:relative;flex:1;min-height:0}
+.wbp-over{position:absolute;inset:0;display:grid;place-items:center;margin:0;pointer-events:none;z-index:5}
+.wbp-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 10px;margin:0;border-block:1px solid var(--wbp-line)}
+.wbp-question{background:color-mix(in srgb,#1971c2 12%,transparent)}
+.wbp-grow{flex:1 1 140px;min-width:0;overflow-wrap:anywhere}
+.wbp-quiet,.wbp-status{opacity:.7}
+.wbp-picked{padding:2px 8px;border-radius:99px;background:color-mix(in srgb,#e8590c 18%,transparent)}
+.wbp-bar input,.wbp-bar select,.wbp-bar button,.wbp-status button{font:inherit;color:inherit;height:30px;box-sizing:border-box;padding:0 10px;border:1px solid var(--wbp-line);border-radius:8px;background:var(--wbp-fill)}
+.wbp-bar button,.wbp-status button{cursor:pointer}
+.wbp-bar button:disabled{opacity:.5;cursor:default}
+.wbp-bar .wbp-main{background:#1971c2;border-color:#1971c2;color:#fff}
+.wbp-bar .wbp-plain,.wbp-status .wbp-plain{background:none;border-color:transparent;text-decoration:underline}
+.wbp-bar :focus-visible,.wbp-status :focus-visible{outline:2px solid #1971c2;outline-offset:1px}
+.wbp-status{min-height:20px;padding:0 10px 6px;font-size:12px}
+.wbp-status button{height:20px;padding:0 4px}
+.wbp-empty{padding:16px;margin:0}
+.wbp-launch{display:inline-grid;place-items:center;width:28px;height:28px;border:0;background:none;color:inherit;cursor:pointer}
+/* The library opens an outside website and adds items this board can't keep. */
+.wbp .sidebar-trigger,.wbp .default-sidebar-trigger,.wbp .App-toolbar__extra-tools-trigger,.wbp .App-toolbar__divider{display:none}

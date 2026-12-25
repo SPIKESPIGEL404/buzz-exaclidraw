@@ -1,0 +1,21 @@
+{
+  "name": "buzz-whiteboards",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --experimental-strip-types --no-warnings --test --test-timeout=10000 --test-force-exit test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@excalidraw/excalidraw": "0.18.1",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/node": "^24.0.0",
+    "fractional-indexing": "3.2.0",
+    "esbuild": "^0.25.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "^5.7.0"
+  }
+}

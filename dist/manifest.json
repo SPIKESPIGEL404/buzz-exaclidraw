@@ -1,0 +1,6 @@
+{
+  "id": "community.whiteboards",
+  "name": "Whiteboards",
+  "apiVersion": 1,
+  "description": "A shared whiteboard in each channel that people and agents both draw on."
+}
